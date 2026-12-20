@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+TestResults/
+*.user
+*.suo
+# never commit signing keys or local settings
+*.snk
+.env
+*.local.json
