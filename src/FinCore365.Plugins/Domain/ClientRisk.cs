@@ -13,7 +13,7 @@
         {
             var score = CountryPoints(country);
             if (complexOwnership) score += 30;
-            // STEP 4: add 30 points when politicallyExposed is true
+            if (politicallyExposed) score += 30;
             return score;
         }
 
