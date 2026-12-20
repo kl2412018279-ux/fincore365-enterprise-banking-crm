@@ -2,10 +2,21 @@
 
 Banking client management on Microsoft Dataverse. Portfolio project, fictional data only. In development.
 
-## Built so far
+## Dataverse plugins (C#)
 
-- `ValidateClientRegistration`: a Dataverse C# plugin that rejects an institutional client with no name, an invalid LEI or a duplicate LEI. Not yet deployed to an environment.
+| Plugin | What it does | Stage |
+|---|---|---|
+| ValidateClientRegistration | Rejects a client with no name, an invalid LEI or a duplicate LEI | PreValidation |
+| ValidateOnboardingTransition | Stops applications skipping stages, and requires a reason to reject | PreOperation |
+| CalculateClientRisk | Sets a risk score and rating that users cannot override | PreOperation |
 
-## Run the tests (Windows)
+The risk rules are for demonstration only. This is not a certified compliance solution.
+
+## Status
+
+- Done: three plugins with automated tests
+- Not yet done: deployment to a Dataverse environment, model-driven app, Power Automate flows
+
+## Run the tests (Windows, .NET 10 SDK)
 
     dotnet test
