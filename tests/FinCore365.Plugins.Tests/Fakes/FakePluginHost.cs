@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using Microsoft.Xrm.Sdk;
 using Microsoft.Xrm.Sdk.Query;
@@ -56,7 +56,7 @@ namespace FinCore365.Plugins.Tests.Fakes
         }
 
         // Anything a plugin is not expected to call fails the test.
-        public Guid Create(Entity entity) => throw new NotSupportedException();
+        public List<Entity> Created { get; } = new List<Entity>(); public Guid Create(Entity entity) { Created.Add(entity); return Guid.NewGuid(); }
         public Entity Retrieve(string entityName, Guid id, ColumnSet columnSet) => throw new NotSupportedException();
         public void Update(Entity entity) => throw new NotSupportedException();
         public void Delete(string entityName, Guid id) => throw new NotSupportedException();

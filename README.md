@@ -8,13 +8,14 @@ Banking client management on Microsoft Dataverse. Portfolio project, fictional d
 |---|---|---|
 | ValidateClientRegistration | Rejects a client with no name, an invalid LEI or a duplicate LEI | PreValidation |
 | ValidateOnboardingTransition | Stops applications skipping stages, and requires a reason to reject | PreOperation |
+| CreateWelcomeTask | Creates a follow-up task for the owner when an account is activated | PostOperation |
 | CalculateClientRisk | Sets a risk score and rating that users cannot override | PreOperation |
 
 The risk rules are for demonstration only. This is not a certified compliance solution.
 
 ## Status
 
-- Done: three plugins with automated tests
+- Done: four plugins with automated tests
 - Not yet done: deployment to a Dataverse environment, model-driven app, Power Automate flows
 
 ## Run the tests (Windows, .NET 10 SDK)
