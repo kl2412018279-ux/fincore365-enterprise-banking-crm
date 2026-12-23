@@ -32,3 +32,8 @@ Duplicate LEI blocked:
 
 ![Duplicate LEI](docs/screenshots/duplicate-lei.png)
 
+
+Risk score calculated by CalculateClientRisk:
+
+![Risk score](docs/screenshots/risk-score.png)
+
