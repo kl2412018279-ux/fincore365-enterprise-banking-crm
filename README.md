@@ -21,3 +21,14 @@ The risk rules are for demonstration only. This is not a certified compliance so
 ## Run the tests (Windows, .NET 10 SDK)
 
     dotnet test
+
+## Running in Dataverse
+
+Invalid LEI blocked by ValidateClientRegistration:
+
+![Invalid LEI](docs/screenshots/invalid-lei.png)
+
+Duplicate LEI blocked:
+
+![Duplicate LEI](docs/screenshots/duplicate-lei.png)
+
