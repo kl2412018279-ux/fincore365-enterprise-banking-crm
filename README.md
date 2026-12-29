@@ -51,3 +51,12 @@ Rejecting needs a reason:
 
 ![Rejection needs reason](docs/screenshots/reject-needs-reason.png)
 
+
+Onboarding stages cannot be skipped:
+
+![Stage skip blocked](docs/screenshots/stage-skip-blocked.png)
+
+Rejecting needs a reason:
+
+![Rejection needs reason](docs/screenshots/reject-needs-reason.png)
+
