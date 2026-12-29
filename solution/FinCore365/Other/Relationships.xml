@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_fc_onboardingapplication" />
+  <EntityRelationship Name="fc_onboardingapplication_Client_account" />
+  <EntityRelationship Name="lk_fc_onboardingapplication_createdby" />
+  <EntityRelationship Name="lk_fc_onboardingapplication_modifiedby" />
+  <EntityRelationship Name="owner_fc_onboardingapplication" />
+  <EntityRelationship Name="team_fc_onboardingapplication" />
+  <EntityRelationship Name="user_fc_onboardingapplication" />
+</EntityRelationships>

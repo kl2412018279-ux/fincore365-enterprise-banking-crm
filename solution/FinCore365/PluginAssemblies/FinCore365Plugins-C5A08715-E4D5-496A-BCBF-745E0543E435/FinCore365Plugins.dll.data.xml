@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PluginAssembly FullName="FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef" PluginAssemblyId="c5a08715-e4d5-496a-bcbf-745e0543e435" CustomizationLevel="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsolationMode>2</IsolationMode>
+  <SourceType>0</SourceType>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <FileName>/PluginAssemblies/FinCore365Plugins-C5A08715-E4D5-496A-BCBF-745E0543E435/FinCore365Plugins.dll</FileName>
+  <PluginTypes>
+    <PluginType AssemblyQualifiedName="FinCore365.Plugins.Accounts.CalculateClientRisk, FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef" PluginTypeId="d56bbf4b-4b06-4ea7-bb43-ac9dee3f4e36" Name="FinCore365.Plugins.Accounts.CalculateClientRisk">
+      <FriendlyName>7f5cea4f-1f8c-4764-ac15-e3ae6a7bab61</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="FinCore365.Plugins.Accounts.ValidateClientRegistration, FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef" PluginTypeId="c49b97ac-98e7-4550-b361-9e3a6c891e7d" Name="FinCore365.Plugins.Accounts.ValidateClientRegistration">
+      <FriendlyName>27c1e1bd-9cbf-49b0-83de-126f06214e68</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="FinCore365.Plugins.Onboarding.CreateWelcomeTask, FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef" PluginTypeId="79d7916c-8a99-48e9-b2f7-3b102378d12e" Name="FinCore365.Plugins.Onboarding.CreateWelcomeTask">
+      <FriendlyName>fc11c81e-37fe-4ced-8b84-3d9bc82bcc75</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="FinCore365.Plugins.Onboarding.ValidateOnboardingTransition, FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef" PluginTypeId="319a3de6-1c56-4c71-b56b-3ad213655dec" Name="FinCore365.Plugins.Onboarding.ValidateOnboardingTransition">
+      <FriendlyName>76124112-4722-41de-8d55-d8cdc87de912</FriendlyName>
+    </PluginType>
+  </PluginTypes>
+</PluginAssembly>

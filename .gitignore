@@ -8,3 +8,6 @@ TestResults/
 *.snk
 .env
 *.local.json
+
+out/
+

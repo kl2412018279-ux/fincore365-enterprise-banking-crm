@@ -70,3 +70,12 @@ Welcome task created automatically on activation:
 
 ![Welcome task](docs/screenshots/welcome-task.png)
 
+
+## Dataverse solution
+
+The unmanaged solution is unpacked in solution/FinCore365 (tables, columns, forms, model-driven app and plugin step registrations).
+
+To rebuild it as a zip:
+
+    pac solution pack --zipfile out\FinCore365.zip --folder solution\FinCore365 --packagetype Unmanaged
+

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="FinCore365.Plugins.Onboarding.ValidateOnboardingTransition: Create of fc_onboardingapplication" SdkMessageProcessingStepId="{6f663537-7a03-f211-b017-7ced8dfe9bb5}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>9ebdbb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeName>FinCore365.Plugins.Onboarding.ValidateOnboardingTransition, FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef</PluginTypeName>
+  <PluginTypeId>319a3de6-1c56-4c71-b56b-3ad213655dec</PluginTypeId>
+  <PrimaryEntity>fc_onboardingapplication</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>FinCore365.Plugins.Onboarding.ValidateOnboardingTransition: Create of fc_onboardingapplication</Description>
+  <FilteringAttributes></FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>1</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>1</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>20</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages />
+</SdkMessageProcessingStep>

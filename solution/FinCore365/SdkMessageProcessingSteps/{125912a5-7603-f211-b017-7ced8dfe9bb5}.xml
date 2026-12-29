@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SdkMessageProcessingStep Name="FinCore365.Plugins.Accounts.ValidateClientRegistration: Update of account" SdkMessageProcessingStepId="{125912a5-7603-f211-b017-7ced8dfe9bb5}" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SdkMessageId>20bebb1b-ea3e-db11-86a7-000a3a5473e8</SdkMessageId>
+  <PluginTypeName>FinCore365.Plugins.Accounts.ValidateClientRegistration, FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef</PluginTypeName>
+  <PluginTypeId>c49b97ac-98e7-4550-b361-9e3a6c891e7d</PluginTypeId>
+  <PrimaryEntity>account</PrimaryEntity>
+  <AsyncAutoDelete>0</AsyncAutoDelete>
+  <Description>FinCore365.Plugins.Accounts.ValidateClientRegistration: Update of account</Description>
+  <FilteringAttributes>name,fc_clienttype,fc_lei</FilteringAttributes>
+  <ImpersonatingUserIdName></ImpersonatingUserIdName>
+  <InvocationSource>0</InvocationSource>
+  <Mode>0</Mode>
+  <Rank>1</Rank>
+  <EventHandlerTypeCode>4602</EventHandlerTypeCode>
+  <Stage>10</Stage>
+  <IsCustomizable>1</IsCustomizable>
+  <IsHidden>0</IsHidden>
+  <SupportedDeployment>0</SupportedDeployment>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <SdkMessageProcessingStepImages>
+    <SdkMessageProcessingStepImage Name="PreImage">
+      <SdkMessageProcessingStepImageId>{1dd69df7-7603-f211-b017-7ced8dfe9bb5}</SdkMessageProcessingStepImageId>
+      <Attributes>name,fc_clienttype,fc_lei</Attributes>
+      <EntityAlias>PreImage</EntityAlias>
+      <ImageType>0</ImageType>
+      <MessagePropertyName>Target</MessagePropertyName>
+      <IsCustomizable>1</IsCustomizable>
+    </SdkMessageProcessingStepImage>
+  </SdkMessageProcessingStepImages>
+</SdkMessageProcessingStep>
