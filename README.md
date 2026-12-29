@@ -42,3 +42,12 @@ Invalid LEI also blocked when an existing client is edited:
 
 ![Invalid LEI on update](docs/screenshots/invalid-lei-update.png)
 
+
+Onboarding stages cannot be skipped:
+
+![Stage skip blocked](docs/screenshots/stage-skip-blocked.png)
+
+Rejecting needs a reason:
+
+![Rejection needs reason](docs/screenshots/reject-needs-reason.png)
+
