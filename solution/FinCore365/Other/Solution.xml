@@ -85,6 +85,7 @@
       <RootComponent type="20" id="{498c021e-8e03-f211-b017-7ced8dfe9bb5}" behavior="0" />
       <RootComponent type="20" id="{816e0ece-8e03-f211-b017-7ced8dfe9bb5}" behavior="0" />
       <RootComponent type="29" id="{9c828832-8503-f211-b017-002248ebacf6}" behavior="0" />
+      <RootComponent type="60" id="{62dd7ef2-9903-f211-b017-7ced8dfe9bb5}" behavior="0" />
       <RootComponent type="62" schemaName="fc_FinCore365" behavior="0" />
       <RootComponent type="70" id="{56b58c75-9003-f211-b017-7ced8dfe9bb5}" behavior="0" />
       <RootComponent type="70" id="{f700e24b-9003-f211-b017-7ced8dfe9bb5}" behavior="0" />

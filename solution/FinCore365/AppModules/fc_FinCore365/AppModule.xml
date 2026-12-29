@@ -13,6 +13,7 @@
     <AppModuleComponent type="1" schemaName="account" />
     <AppModuleComponent type="1" schemaName="fc_onboardingapplication" />
     <AppModuleComponent type="1" schemaName="task" />
+    <AppModuleComponent type="60" id="{62dd7ef2-9903-f211-b017-7ced8dfe9bb5}" />
     <AppModuleComponent type="62" schemaName="fc_FinCore365" />
   </AppModuleComponents>
   <AppModuleRoleMaps>

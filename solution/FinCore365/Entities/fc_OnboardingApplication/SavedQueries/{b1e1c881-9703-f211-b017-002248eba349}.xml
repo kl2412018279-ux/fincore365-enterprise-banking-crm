@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{b1e1c881-9703-f211-b017-002248eba349}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="fc_name" select="1" icon="1" preview="1">
+        <row name="result" id="fc_onboardingapplicationid">
+          <cell name="fc_name" width="200" />
+          <cell name="fc_client" width="100" />
+          <cell name="fc_stage" width="100" />
+          <cell name="ownerid" width="100" />
+          <cell name="fc_rejectionreason" width="139" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" output-format="xml-platform" mapping="logical" distinct="true">
+        <entity name="fc_onboardingapplication">
+          <attribute name="fc_name" />
+          <attribute name="fc_onboardingapplicationid" />
+          <attribute name="fc_client" />
+          <attribute name="fc_stage" />
+          <attribute name="ownerid" />
+          <filter type="and">
+            <condition attribute="fc_stage" operator="eq" value="100000007" />
+          </filter>
+          <attribute name="fc_rejectionreason" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.1</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Rejected Applications" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

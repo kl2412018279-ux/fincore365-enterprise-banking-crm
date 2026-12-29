@@ -79,3 +79,8 @@ To rebuild it as a zip:
 
     pac solution pack --zipfile out\FinCore365.zip --folder solution\FinCore365 --packagetype Unmanaged
 
+
+## FinCore Operations dashboard
+
+![Dashboard](docs/screenshots/dashboard-overview.png)
+
