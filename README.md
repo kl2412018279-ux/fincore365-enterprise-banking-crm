@@ -60,3 +60,8 @@ Rejecting needs a reason:
 
 ![Rejection needs reason](docs/screenshots/reject-needs-reason.png)
 
+
+Activated accounts are locked:
+
+![Active is final](docs/screenshots/active-is-final.png)
+
