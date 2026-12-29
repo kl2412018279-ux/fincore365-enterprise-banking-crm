@@ -28,11 +28,7 @@ namespace FinCore365.Plugins.Domain
 
             if (to == OnboardingStage.Rejected)
             {
-                if (to == OnboardingStage.Rejected)
-{
-    if (string.IsNullOrWhiteSpace(rejectionReason)) return "Enter a rejection reason.";
-    return null;
-}
+                if (string.IsNullOrWhiteSpace(rejectionReason)) return "Enter a rejection reason.";
                 return null;
             }
 

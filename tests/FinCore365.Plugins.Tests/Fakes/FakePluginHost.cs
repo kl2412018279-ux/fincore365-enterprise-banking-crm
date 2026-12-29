@@ -57,8 +57,16 @@ namespace FinCore365.Plugins.Tests.Fakes
 
         // Anything a plugin is not expected to call fails the test.
         public List<Entity> Created { get; } = new List<Entity>(); public Guid Create(Entity entity) { Created.Add(entity); return Guid.NewGuid(); }
-        public Entity Retrieve(string entityName, Guid id, ColumnSet columnSet) => throw new NotSupportedException();
-        public void Update(Entity entity) => throw new NotSupportedException();
+        // Retrieve and Update fail by default; a test opts in by setting OnRetrieve or AllowUpdates.
+        public Func<string, Guid, Entity> OnRetrieve { get; set; } = (name, id) => throw new NotSupportedException();
+        public Entity Retrieve(string entityName, Guid id, ColumnSet columnSet) => OnRetrieve(entityName, id);
+        public bool AllowUpdates { get; set; }
+        public List<Entity> Updated { get; } = new List<Entity>();
+        public void Update(Entity entity)
+        {
+            if (!AllowUpdates) throw new NotSupportedException();
+            Updated.Add(entity);
+        }
         public void Delete(string entityName, Guid id) => throw new NotSupportedException();
         public OrganizationResponse Execute(OrganizationRequest request) => throw new NotSupportedException();
         public void Associate(string entityName, Guid entityId, Relationship relationship, EntityReferenceCollection relatedEntities) => throw new NotSupportedException();
