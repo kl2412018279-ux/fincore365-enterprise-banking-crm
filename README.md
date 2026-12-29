@@ -37,3 +37,8 @@ Risk score calculated by CalculateClientRisk:
 
 ![Risk score](docs/screenshots/risk-score.png)
 
+
+Invalid LEI also blocked when an existing client is edited:
+
+![Invalid LEI on update](docs/screenshots/invalid-lei-update.png)
+
