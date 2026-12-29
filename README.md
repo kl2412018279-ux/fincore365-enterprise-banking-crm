@@ -15,8 +15,8 @@ The risk rules are for demonstration only. This is not a certified compliance so
 
 ## Status
 
-- Done: four plugins with automated tests
-- Not yet done: deployment to a Dataverse environment, model-driven app, Power Automate flows
+- Done: four plugins with 55 automated tests
+- Deployed to a Dataverse sandbox with a model-driven app; all four plugins verified there. Not yet done: business process flow, Power Automate, Power BI
 
 ## Run the tests (Windows, .NET 10 SDK)
 
@@ -64,4 +64,9 @@ Rejecting needs a reason:
 Activated accounts are locked:
 
 ![Active is final](docs/screenshots/active-is-final.png)
+
+
+Welcome task created automatically on activation:
+
+![Welcome task](docs/screenshots/welcome-task.png)
 
