@@ -1,0 +1,125 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{a6a7d46d-eb4c-49e2-bbd8-0d9913a98e8b}</formid>
+    <IntroducedVersion>1.0.0.1</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{2ca413bc-031a-4e2f-ab9c-2f1da220047a}" name="StageStep3" locklevel="0" expanded="true" visible="false" labelid="{942bab51-4efd-40b7-a899-80b4c56859e3}">
+          <labels>
+            <label description="Application" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{bb2a2029-4a4e-8970-c41f-6a1660784ab3}" name="StageStep3_section1" labelid="{48f57afe-4993-49bd-b5ef-bbc7d83a744a}">
+                  <labels>
+                    <label description="Application" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{20e29743-3685-46cf-8d0c-302a6f65d0de}" showlabel="true" visible="true" labelid="{615d742f-9ba0-49c0-a0b0-c78a557dcf5b}">
+                        <labels>
+                          <label description="Client" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_fc_onboardingapplication_fc_clientonboardingprocess:fc_client" classid="{270bd3db-d9af-4782-9025-509e298dec0a}" datafieldname="fc_client" relationship="bpf_fc_onboardingapplication_fc_clientonboardingprocess" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{42164e5c-dacd-4cd7-beb0-9ac4c51e37d0}" name="StageStep7" locklevel="0" expanded="true" visible="false" labelid="{d9940e94-4e6a-4f50-b2c0-025464962bba}">
+          <labels>
+            <label description="Documents" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{aabce371-206c-a4cc-1234-09584a069de6}" name="StageStep7_section1" labelid="{5985adbc-72bf-4f6d-bf3f-a6cc051db5d0}">
+                  <labels>
+                    <label description="Documents" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{dd6ee26e-2919-4114-bb88-cc331e6dc4f5}" showlabel="true" visible="true" labelid="{bbdeb1e5-77f7-41c8-8cb9-d13c4c140dff}">
+                        <labels>
+                          <label description="Documents Received" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_fc_onboardingapplication_fc_clientonboardingprocess:fc_documentsreceived" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="fc_documentsreceived" relationship="bpf_fc_onboardingapplication_fc_clientonboardingprocess" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{2d6ae1fc-061c-48f5-9179-204f383daef3}" name="StageStep11" locklevel="0" expanded="true" visible="false" labelid="{1b6c3326-3e6b-4de7-a7ec-1f50d32030d9}">
+          <labels>
+            <label description="Compliance And Risk" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{84a07900-118f-50f9-27cf-71991e6aee9b}" name="StageStep11_section1" labelid="{6476564e-e8de-499b-acd8-e68aad5f5594}">
+                  <labels>
+                    <label description="Compliance And Risk" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{8c09d500-67ba-4b76-a9d6-3475b1313b38}" showlabel="true" visible="true" labelid="{a4ad14f1-3179-4e33-aa28-963815096389}">
+                        <labels>
+                          <label description="KYC Complete" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_fc_onboardingapplication_fc_clientonboardingprocess:fc_kyccomplete" classid="{67fac785-cd58-4f9f-abb3-4b7ddc6ed5ed}" datafieldname="fc_kyccomplete" relationship="bpf_fc_onboardingapplication_fc_clientonboardingprocess" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+        <tab verticallayout="true" id="{b5c560de-694a-4e28-9235-45802872faea}" name="StageStep15" locklevel="0" expanded="true" visible="false" labelid="{56d66217-c775-467f-b3c5-f11857709efc}">
+          <labels>
+            <label description="Decision" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showbar="false" columns="1" id="{c8786dc9-a4c9-2e7a-c4bb-16807d2028cf}" name="StageStep15_section1" labelid="{0f483afa-0035-49d0-bd43-92e331e2029e}">
+                  <labels>
+                    <label description="Decision" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{637382d7-cea7-47c1-847c-f3dfb24aa9ba}" showlabel="true" visible="true" labelid="{c5e0da34-02ba-4a21-96a4-557b5d1d7f1f}">
+                        <labels>
+                          <label description="Stage" languagecode="1033" />
+                        </labels>
+                        <control id="bpf_fc_onboardingapplication_fc_clientonboardingprocess:fc_stage" classid="{3ef39988-22bb-4f0b-bbbe-64b5a3748aee}" datafieldname="fc_stage" relationship="bpf_fc_onboardingapplication_fc_clientonboardingprocess" isrequired="true" disabled="false" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

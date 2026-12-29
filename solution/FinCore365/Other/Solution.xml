@@ -79,8 +79,15 @@
     </Publisher>
     <RootComponents>
       <RootComponent type="1" schemaName="account" behavior="2" />
+      <RootComponent type="1" schemaName="fc_clientonboardingprocess" behavior="0" />
       <RootComponent type="1" schemaName="fc_onboardingapplication" behavior="0" />
+      <RootComponent type="20" id="{16f86d87-8c03-f211-b017-7ced8dfe9bb5}" behavior="0" />
+      <RootComponent type="20" id="{498c021e-8e03-f211-b017-7ced8dfe9bb5}" behavior="0" />
+      <RootComponent type="20" id="{816e0ece-8e03-f211-b017-7ced8dfe9bb5}" behavior="0" />
+      <RootComponent type="29" id="{9c828832-8503-f211-b017-002248ebacf6}" behavior="0" />
       <RootComponent type="62" schemaName="fc_FinCore365" behavior="0" />
+      <RootComponent type="70" id="{56b58c75-9003-f211-b017-7ced8dfe9bb5}" behavior="0" />
+      <RootComponent type="70" id="{f700e24b-9003-f211-b017-7ced8dfe9bb5}" behavior="0" />
       <RootComponent type="80" schemaName="fc_FinCore365" behavior="0" />
       <RootComponent type="91" id="{c5a08715-e4d5-496a-bcbf-745e0543e435}" schemaName="FinCore365.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=c62bf4d444f49eef" behavior="0" />
       <RootComponent type="92" id="{0883d2c5-e9fe-f111-a2d0-002248eba349}" behavior="0" />

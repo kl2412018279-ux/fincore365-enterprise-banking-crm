@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Workflow WorkflowId="{9c828832-8503-f211-b017-002248ebacf6}" Name="Client Onboarding Process" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <XamlFileName>/Workflows/ClientOnboardingProcess-9C828832-8503-F211-B017-002248EBACF6.xaml</XamlFileName>
+  <Type>1</Type>
+  <Subprocess>0</Subprocess>
+  <Category>4</Category>
+  <Mode>0</Mode>
+  <Scope>4</Scope>
+  <OnDemand>0</OnDemand>
+  <TriggerOnCreate>1</TriggerOnCreate>
+  <TriggerOnDelete>0</TriggerOnDelete>
+  <AsyncAutodelete>0</AsyncAutodelete>
+  <SyncWorkflowLogOnFailure>0</SyncWorkflowLogOnFailure>
+  <StateCode>1</StateCode>
+  <StatusCode>2</StatusCode>
+  <processorder>100</processorder>
+  <RunAs>1</RunAs>
+  <UniqueName>fc_clientonboardingprocess</UniqueName>
+  <IsTransacted>1</IsTransacted>
+  <IntroducedVersion>1.0.0.1</IntroducedVersion>
+  <IsCustomizable>1</IsCustomizable>
+  <BusinessProcessType>0</BusinessProcessType>
+  <IsCustomProcessingStepAllowedForOtherPublishers>1</IsCustomProcessingStepAllowedForOtherPublishers>
+  <ProcessTriggerScope>1</ProcessTriggerScope>
+  <ModernFlowType>0</ModernFlowType>
+  <PrimaryEntity>fc_OnboardingApplication</PrimaryEntity>
+  <LocalizedNames>
+    <LocalizedName languagecode="1033" description="Client Onboarding Process" />
+  </LocalizedNames>
+  <labels>
+    <steplabels id="{2ca413bc-031a-4e2f-ab9c-2f1da220047a}">
+      <label languagecode="1033" description="Application" />
+    </steplabels>
+    <steplabels id="{20e29743-3685-46cf-8d0c-302a6f65d0de}">
+      <label languagecode="1033" description="Client" />
+    </steplabels>
+    <steplabels id="{42164e5c-dacd-4cd7-beb0-9ac4c51e37d0}">
+      <label languagecode="1033" description="Documents" />
+    </steplabels>
+    <steplabels id="{dd6ee26e-2919-4114-bb88-cc331e6dc4f5}">
+      <label languagecode="1033" description="Documents Received" />
+    </steplabels>
+    <steplabels id="{2d6ae1fc-061c-48f5-9179-204f383daef3}">
+      <label languagecode="1033" description="Compliance And Risk" />
+    </steplabels>
+    <steplabels id="{8c09d500-67ba-4b76-a9d6-3475b1313b38}">
+      <label languagecode="1033" description="KYC Complete" />
+    </steplabels>
+    <steplabels id="{b5c560de-694a-4e28-9235-45802872faea}">
+      <label languagecode="1033" description="Decision" />
+    </steplabels>
+    <steplabels id="{637382d7-cea7-47c1-847c-f3dfb24aa9ba}">
+      <label languagecode="1033" description="Stage" />
+    </steplabels>
+  </labels>
+</Workflow>

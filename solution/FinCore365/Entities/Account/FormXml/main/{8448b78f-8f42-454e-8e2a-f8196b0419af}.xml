@@ -104,6 +104,14 @@
                         <control id="fc_riskscore" classid="{C6D124CA-7EDA-4A60-AEA9-7FB8D318B68F}" datafieldname="fc_riskscore" disabled="true" />
                       </cell>
                     </row>
+                    <row>
+                      <cell id="{329b75fa-2880-4b6c-a9e5-dec007b454e2}" locklevel="0" colspan="1" rowspan="1" ordinalvalue="10013" solutionaction="Added">
+                        <labels>
+                          <label description="Compliance Notes" languagecode="1033" />
+                        </labels>
+                        <control id="fc_compliancenotes" classid="{E0DECE4B-6FC8-4A8F-A065-082708572369}" datafieldname="fc_compliancenotes" disabled="false" />
+                      </cell>
+                    </row>
                   </rows>
                 </section>
                 <section name="ADDRESS" showlabel="true" locklevel="0" showbar="false" id="{cc0fe06e-4b5f-4648-A62d-84d1514e1fc5}" IsUserDefined="0" layout="varwidth" columns="1" labelwidth="115" celllabelposition="Left" ordinalvalue="1">
@@ -255,7 +263,7 @@
         </rows>
       </header>
       <footer id="{0ce5e165-e312-4576-b657-65ba7ea3332e}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left" solutionaction="Added">
-        <rows></rows>
+        <rows />
       </footer>
     </form>
     <LocalizedNames>
