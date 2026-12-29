@@ -84,3 +84,14 @@ To rebuild it as a zip:
 
 ![Dashboard](docs/screenshots/dashboard-overview.png)
 
+
+## FinCore Operations dashboard
+
+| Onboarding by stage | Clients by risk rating |
+|---|---|
+| ![Onboarding by stage](docs/screenshots/dashboard-onboarding-by-stage.png) | ![Clients by risk](docs/screenshots/dashboard-clients-by-risk.png) |
+
+| High risk clients | Active onboarding |
+|---|---|
+| ![High risk clients](docs/screenshots/dashboard-high-risk-clients.png) | ![Active onboarding](docs/screenshots/dashboard-active-onboarding.png) |
+
